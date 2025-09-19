@@ -1,0 +1,1 @@
+game:GetService("Players").LocalPlayer.Stats.x2NinjutsuTime.Value = 12.5
